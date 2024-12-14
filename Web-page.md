@@ -1,1 +1,1 @@
-[web page](file:///C:/Users/Zeynep/OneDrive/Belgeler/index.html)
+[web page](index.html)
