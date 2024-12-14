@@ -1,1 +1,1 @@
-[web page](index.html)
+[web page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/blob/cdbd93df0b49bd9c5a7128f55f81fb169dce4eea/index.html)
