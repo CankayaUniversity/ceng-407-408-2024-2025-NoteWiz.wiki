@@ -470,3 +470,127 @@ AI Service Unavailability:
 Post Conditions:
 
     The note is successfully created and stored in the user's account, or the process is cancelled.
+
+![image](https://github.com/user-attachments/assets/50ce9367-575c-4126-8117-a3ecd336c075)
+
+###### 3.2.2.4.2 Note Visualization
+
+Summary:
+
+    This diagram outlines the automatic cover generation process for notes,enhancing visual organization and note identification through AI-generated imagery and visual elements.
+
+Actors:
+
+    User: The note creator
+
+    System: The application's cover generation and display components
+
+Precondition:
+
+    A note must be created or in the process of being created
+
+    The system's AI image generation service must be available
+
+Basic Sequence:
+
+    Start: The process begins when a new note is created or saved.
+
+    Cover Generation Process:
+
+        Content Analysis
+
+        System analyzes note title, content, and metadata
+
+        Identifies key themes and subject matter
+
+        Determines appropriate visual elements
+
+        Visual Generation
+
+        System creates a unique cover image based on:
+
+            Note content analysis
+
+            User-added tags or categories
+
+        Display Integration
+
+        System applies the generated cover to the note
+
+    Exit: The cover is finalized and associated with the note in the system.
+
+Exceptions:
+
+    Generation Failure: If cover generation fails, the system:
+
+        Applies a default cover template
+
+        Logs the failure for system monitoring
+
+        Allows manual cover selection by the user
+
+![image](https://github.com/user-attachments/assets/686e0ebe-4250-462a-9850-4293824bb529)
+
+#### 3.2.2.5 Note Sharing
+
+Summary:
+
+    This diagram outlines the process of sharing notes with other users, enabling
+collaboration and efficient knowledge exchange.
+
+Actors:
+
+    User: The individual sharing the note
+
+    System: The application's note sharing service
+
+Precondition:
+
+    The user must be logged into the system.
+
+    The note to be shared must exist in the user's account.
+
+Basic Sequence:
+
+    Start: The user selects a note to share from their note list.
+
+    Share Options: The system provides sharing options:
+
+        Share via email
+
+        Generate a sharable link
+
+        Share to a group or specific users within the system
+
+    Select Recipients: The user specifies the recipients or sharing method.
+
+    Permission Setting:
+
+        The user sets permissions (e.g., view-only, edit, comment).
+
+    Confirmation: The system confirms the note-sharing action.
+
+    Notification:
+
+        Recipients receive a notification or email with the shared note link.
+
+    Exit: The process concludes, and the user returns to the note management
+page.
+
+Exceptions:
+
+    Sharing Failure: If sharing fails due to network or system issues:
+
+        The system displays an error message.
+
+        The user can retry or cancel the sharing process.
+
+Post Conditions:
+
+    The note is successfully shared with the specified recipients.
+
+    Recipients can access the note based on the permissions set by the user.
+
+![image](https://github.com/user-attachments/assets/5a8a476f-7126-4333-9fc3-5b3a26fb9a58)
+
+
