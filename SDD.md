@@ -317,9 +317,11 @@ addition to this, admin can delete an account, approve participant accounts and 
 new admin.
 
 Actor:
+
     Participant, admin Precondition: User must run the program.
 
 Basic Sequence:
+
     User must register if s/he doesn’t have an account.
 
     User shall login to the system by entering his/her username and password.
@@ -343,8 +345,7 @@ Exception:
 #### 3.2.2.3 Main Menu
 
 Summary:
-    This activity diagram outlines the interactions available in the main menu for participants and
-admins. The menu provides access to core functionalities of the system.
+    This activity diagram outlines the interactions available in the main menu for participants and admins. The menu provides access to core functionalities of the system.
 
 Actors:
 
@@ -380,25 +381,21 @@ Basic Sequence:
 
         The admin can select from the following additional options:
 
-        "Approve Accounts": Displays pending account registrations
-for approval.
+        "Approve Accounts": Displays pending account registrations for approval.
 
         "Delete Account": Allows the admin to remove a user account.
 
-        "Add New Admin": Opens the interface to register a new
-admin account.
+        "Add New Admin": Opens the interface to register a new admin account.
 
     Exit:
 
-        The user selects the "Exit" option to log out and return to the login
-screen.
+        The user selects the "Exit" option to log out and return to the login screen.
 
 Exception:
 
     Menu Load Failure:
 
-        If the main menu fails to load, an error message is displayed, and the user is
-prompted to restart the application.
+        If the main menu fails to load, an error message is displayed, and the user is prompted to restart the application.
 
 Post Conditions:
 
@@ -407,3 +404,69 @@ Post Conditions:
 Priority:
 
     Medium
+
+![image](https://github.com/user-attachments/assets/e897c1b0-338f-461a-93bb-70d4d97c325e)
+
+#### 3.2.2.4 Note Creation and Management
+
+##### 3.2.2.4.1 Note Creation and Management 
+
+This diagram describes the note creation process, allowing users to create, edit, and manage
+notes with AI-assisted features. The system supports rich content creation including media
+attachments and AI-powered interactions.
+
+Actors:
+
+    User: A regular user of the system creating and managing notes. System: The application handling note creation and AI interactions.
+
+Precondition: 
+
+    The user must be logged into the system and have accessed the note creation interface.
+
+Basic Sequence:
+
+    Start: The user initiates note creation from the main menu.
+
+    Note Creation Process:
+
+        "Enter Title": Provides a name for the note.
+
+        "Add Content": Types or pastes the main note content.
+
+        "Add Attachments": Includes images, links, or other media.
+
+        "AI Interactions": Asks questions about note content and receives AI assistance.
+
+    AI Integration Features:
+
+        "Generate Cover Image": Creates a relevant cover image based on note content.
+
+        "Answer Questions": Responds to user queries about note content.
+
+        "Add AI Responses": Incorporates AI answers as pop-up items or inline text.
+
+    Note Management:
+
+        "Save Note": Stores the note in the user's account.
+
+        "Share Note": Distributes the note to selected recipients.
+
+        "Edit Note": Modifies existing note content.
+
+        "Delete Note": Removes the note with confirmation.
+
+    Exit:
+
+        The user completes note creation and returns to the note list view.
+
+Exceptions:
+
+    Save Failure: If note saving fails, an error message appears, and the system preserves the content for retry.
+
+AI Service Unavailability:
+
+     If AI features are temporarily unavailable, the system continues with basic note functionality.
+
+Post Conditions:
+
+    The note is successfully created and stored in the user's account, or the process is cancelled.
