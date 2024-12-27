@@ -234,6 +234,7 @@ including user actions and system responses.
 #### 3.2.2.1 Sign up and Log in
 
 Summary:
+
     -This activity diagram outlines the steps for a user to sign up and log in to the
 system. It includes actions for both participants and system responses.
 
