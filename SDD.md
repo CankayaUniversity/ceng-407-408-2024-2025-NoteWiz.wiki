@@ -226,3 +226,9 @@ including user actions and system responses.
     -Priority:
 
          -High
+
+![image](https://github.com/user-attachments/assets/7c46a4f1-e0b8-4d5e-8b8c-fc3ee7c90d8c)
+
+### 3.2 2 User Interface Logic and Workflows
+
+#### 3.2.2.1 Sign up and Log in
