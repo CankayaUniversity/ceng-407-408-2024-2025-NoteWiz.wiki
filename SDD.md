@@ -302,3 +302,108 @@ Post Conditions:
 Priority:
 
     -High
+
+![image](https://github.com/user-attachments/assets/55ec6872-9a39-43a5-9b36-a0cbbb339b89)
+
+
+#### 3.2.2.2 Profile Management
+
+Summary:
+
+    This system is used by participant and admin.
+
+Participant can login, register, and update personal information and exit from the system. In
+addition to this, admin can delete an account, approve participant accounts and add a
+new admin.
+
+Actor:
+    Participant, admin Precondition: User must run the program.
+
+Basic Sequence:
+    User must register if s/he doesn’t have an account.
+
+    User shall login to the system by entering his/her username and password.
+
+    User can update his/her personal information by selecting the update button from the user menu.
+
+    Admin can delete a user account by selecting the delete button from the admin menu.
+
+    Admin can approve a user account which is registered recently by selecting approve from admin menu.
+
+    Admin can add a new admin by selecting add new admin button from admin menu.
+
+    User can exit from the system by selecting the exit button.
+
+Exception:
+
+    Database connection can be failed. 
+
+![image](https://github.com/user-attachments/assets/cb259c5b-b1b9-439e-a9b7-299f6c23ff4b)
+
+#### 3.2.2.3 Main Menu
+
+Summary:
+    This activity diagram outlines the interactions available in the main menu for participants and
+admins. The menu provides access to core functionalities of the system.
+
+Actors:
+
+    Participant: A regular user of the system.
+
+    Admin: A user with elevated privileges.
+
+Precondition:
+
+    The user must be logged into the system.
+
+Basic Sequence:
+
+    Start:
+
+        The user accesses the main menu after logging in.
+
+    Participant Options:
+
+        The participant can select from the following options:
+
+        “Create Note": Opens the note creation interface.
+
+        "View Notes": Displays a list of saved notes.
+
+        "Update Profile": Opens the profile management screen.
+
+        "Exit": Logs the participant out of the system.
+
+        “Share Notes” can observe the note sharing screen.
+
+    Admin Options:
+
+        The admin can select from the following additional options:
+
+        "Approve Accounts": Displays pending account registrations
+for approval.
+
+        "Delete Account": Allows the admin to remove a user account.
+
+        "Add New Admin": Opens the interface to register a new
+admin account.
+
+    Exit:
+
+        The user selects the "Exit" option to log out and return to the login
+screen.
+
+Exception:
+
+    Menu Load Failure:
+
+        If the main menu fails to load, an error message is displayed, and the user is
+prompted to restart the application.
+
+Post Conditions:
+
+    The selected action is successfully completed, or the user exits the system.
+
+Priority:
+
+    Medium
