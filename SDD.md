@@ -232,3 +232,72 @@ including user actions and system responses.
 ### 3.2 2 User Interface Logic and Workflows
 
 #### 3.2.2.1 Sign up and Log in
+
+Summary:
+    -This activity diagram outlines the steps for a user to sign up and log in to the
+system. It includes actions for both participants and system responses.
+
+Actors:
+
+    -Participant: The user interacting with the system.
+
+Precondition:
+
+    -The user must have the program running.
+
+Basic Sequence:
+
+    -Start:
+
+         -The user starts the program.
+
+    -Sign Up:
+
+         -The user selects the "Sign Up" option.
+
+         -The system displays the registration form.
+
+         -The user enters required details (e.g., username, password, email).
+
+         -The system validates the inputs.
+
+         -If inputs are valid, the system saves the user's data to the database.
+
+         -A success message is displayed to the user.
+
+    -Login:
+
+         -The user selects the "Login" option.
+
+         -The system displays the login form.
+
+         -The user enters their username and password.
+
+         -The system validates the credentials against the database.
+
+         -If credentials are valid, the user is granted access to the system.
+
+         -If invalid, an error message is displayed.
+
+    -Exit:
+         -The user can choose to exit the system at any time by selecting the "Exit" option.
+
+         -The system logs the user out and terminates the session.
+
+Exception:
+
+    -Database Connection Failure:
+
+         -If the database connection fails during sign-up or login, an error message is displayed.
+
+         -The user is prompted to try again later.
+
+Post Conditions:
+
+    -The user's account is successfully created and stored in the database (if signing up).
+
+    -The user is logged into the system (if logging in).
+
+Priority:
+
+    -High
