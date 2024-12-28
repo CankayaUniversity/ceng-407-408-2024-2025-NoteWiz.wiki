@@ -593,4 +593,401 @@ Post Conditions:
 
 ![image](https://github.com/user-attachments/assets/5a8a476f-7126-4333-9fc3-5b3a26fb9a58)
 
+#### 3.2.2.6 Document Upload and Processing
 
+Summary: This diagram describes the process of uploading and processing documents to extract and integrate content into notes.
+
+Actors:
+
+        User: The individual uploading the document
+
+	System: The application's document processing component
+
+Precondition:
+
+	The user must be logged into the system.
+
+	The document to be uploaded must be accessible from the user's device.
+
+Basic Sequence:
+
+	Start: The user selects the "Upload Document" option.
+
+	File Selection:
+
+	    The user browses and selects a document (e.g., PDF, Word file).
+
+	    The system validates the file format.
+
+	Content Extraction:
+
+	    The system processes the document to extract text, images, and metadata.
+
+	    Extracted content is displayed for user review.
+
+	Integration:
+
+	    The user chooses how to integrate the content (e.g., as a new note, append to an existing note).
+
+	    The system processes the integration.
+
+	Confirmation: The system confirms successful document upload and integration.
+
+	Exit: The user returns to the document management interface.
+
+Exceptions:
+
+	Invalid File Format:
+
+	    The system rejects unsupported file formats and displays an error message.
+
+	Processing Failure:
+
+	    The system logs the failure and prompts the user to retry.
+
+Post Conditions:
+
+	The document content is successfully extracted and integrated into the note.
+
+	The processed content is available in the user's note list.
+
+![image](https://github.com/user-attachments/assets/ce951ff2-b284-44a1-b8a7-67e25ce5f6eb)
+
+#### 3.2.2.7 AI Chat Page (AI-powered question asking)
+
+Summary: This diagram illustrates the interaction between users and the AI chat feature for asking questions and receiving context-aware answers.
+
+Actors:
+
+	User: The individual interacting with the AI chat
+
+	System: The AI-powered question-answering module
+
+Precondition:
+
+	The user must be logged into the system.
+
+	The AI service must be active and operational.
+
+Basic Sequence:
+
+	Start: The user navigates to the AI chat page.
+
+	Question Input: The user enters a question into the chat interface.
+
+	Processing:
+
+	    The system analyzes the question using NLP algorithms.
+
+	    Relevant context from the user's notes is retrieved, if applicable.
+
+	Response Generation:
+
+	    The AI generates an answer based on the question and available context.
+
+	Display Response:
+
+	    The system displays the AI's response to the user.
+
+	Follow-up Interaction:
+
+	    The user can ask follow-up questions or clarify the query.
+
+	    If the user approves the answer, it can be added as a pop-up
+
+	Exit: The user closes the chat or navigates to another feature.
+
+Exceptions:
+
+	Service Unavailability:
+
+	    If the AI service is down, the system displays a fallback message and logs the issue.
+
+	Ambiguous Query:
+
+	    If the query is unclear, the system prompts the user for clarification.
+
+Post Conditions:
+
+	The user receives an accurate and relevant response to their question.
+
+	The AI interaction log is updated for future enhancements.
+
+![image](https://github.com/user-attachments/assets/a02abfe8-e612-4450-8ea2-a244868f888a)
+
+#### 3.2.2.8 Forgot Password Pages
+
+
+Summary: This diagram outlines the process for users to reset their password if forgotten.
+
+Actors:
+
+	User: The individual requesting a password reset
+
+	System: The password management module
+
+Precondition:
+
+	The user must have a registered email address in the system.
+
+Basic Sequence:
+
+	Start: The user selects the "Forgot Password" link on the login page.
+
+	Email Input:
+
+	    The user enters their registered email address.
+
+	    The system validates the email format and checks its existence in the database.
+
+	Email Verification:
+
+	    The system sends a password reset link to the user's email.
+
+	Link Access:
+
+	    The user clicks the link and is redirected to the password reset page.
+
+	New Password Entry:
+
+	    The user enters and confirms a new password.
+
+	    The system validates the password's strength and matches both entries.
+
+	Confirmation:
+
+	    The system updates the password and notifies the user of success.
+
+	Exit: The user returns to the login page to access the system with the new password.
+
+Exceptions:
+
+	Invalid Email:
+
+	    The system rejects unregistered email addresses and displays an error.
+
+	Expired Link:
+
+	    If the reset link is expired, the system prompts the user to request a new one.
+
+Post Conditions:
+
+	The user's password is successfully reset.
+
+	The system ensures secure access with the updated credentials.
+
+![image](https://github.com/user-attachments/assets/746bf292-0573-41f4-9b74-b7e106f70754)
+
+### 3.2.3 Amind Pages
+
+Summary: These diagrams describe the functionalities available to administrators for managing users and system configurations.
+
+#### 3.2.3.1 User Record Page
+
+Summary: This diagram details the process for viewing and managing user records.
+
+Actors:
+
+	Admin: The individual managing user records
+
+	System: The user management module
+
+Precondition:
+
+	The admin must be logged into the system with appropriate permissions.
+
+Basic Sequence:
+
+	Start: The admin navigates to the User Record page.
+
+	View Records:
+
+	    The system displays a list of registered users with details.
+
+	Search/Filter:
+
+	    The admin can search or filter user records based on criteria.
+
+	Action Options:
+
+	    The admin selects an action (e.g., view details, delete user, export data).
+
+	Confirmation: The system processes the action and confirms completion.
+
+	Exit: The admin logs out or navigates to another page.
+
+Exceptions:
+
+	Access Denied:
+
+	    The system blocks unauthorized access attempts and logs the incident.
+
+Post Conditions:
+
+	User records are effectively managed with the selected actions.
+
+![image](https://github.com/user-attachments/assets/0e45996b-1edf-4204-9f81-39e48d63a93f)
+
+#### 3.2.3.1 User Record Page
+
+Summary: This diagram details the process for viewing and managing user records.
+
+Actors:
+
+	Admin: The individual managing user records
+
+	System: The user management module
+
+Precondition:
+
+	The admin must be logged into the system with appropriate permissions.
+
+Basic Sequence:
+
+	Start: The admin navigates to the User Record page.
+
+	View Records:
+
+	    The system displays a list of registered users with details.
+
+	Search/Filter:
+
+	    The admin can search or filter user records based on criteria.
+
+	Action Options:
+
+	    The admin selects an action (e.g., view details, delete user, export data).
+
+	Confirmation: The system processes the action and confirms completion.
+
+	Exit: The admin logs out or navigates to another page.
+
+Exceptions:
+
+	Access Denied:
+
+	The system blocks unauthorized access attempts and logs the incident.
+
+Post Conditions:
+
+	User records are effectively managed with the selected actions.
+
+![image](https://github.com/user-attachments/assets/de09616c-023a-423a-b0c5-7942dc36de6e)
+
+#### 3.2.3.2 User Access Control Page
+
+Summary: This diagram outlines the access control management process, allowing system administrators to manage user roles, add/remove users, and control system access permissions.
+
+Actors:  The system administrator
+
+System: The application's access control management components
+
+Precondition:
+
+	Administrator must be logged into the system
+
+	Administrator must have sufficient privileges
+
+	System access control service must be available
+
+Basic Sequence: 
+
+	Start: The process begins when an administrator accesses the User Access Control page.
+
+	Access Control Process
+
+	    Role Management
+
+	        System displays current user roles and permissions
+
+	        Administrator can view existing role assignments
+
+	        System allows role updates and modifications
+
+	    User Management
+
+	        System enables adding new users to the system
+
+	        Administrator can remove existing users
+
+	        System processes user access changes
+
+	    Action Processing
+
+	        System validates administrator actions
+
+	        Updates are applied to user permissions
+
+	        System confirms successful changes
+
+	Exit: The changes are finalized and saved in the system.
+
+Exceptions: Action Failure: If action processing fails, the system:
+
+	Displays an error message
+
+	Returns to waiting state
+
+	Allows administrator to retry action or return to menu
+
+![image](https://github.com/user-attachments/assets/8513b898-d30f-4696-8020-3741bd3dca79)
+
+### 3.2.4 Settings Page
+
+Summary: This diagram describes the process for managing user-specific settings and system configurations, enabling personalized and optimized application usage.
+
+Actors:
+
+	User: The individual modifying settings for their account.
+
+	System: The application's settings management module.
+
+Precondition:
+
+	The user must be logged into the system.
+
+Basic Sequence:
+
+	Start: The user navigates to the Settings page from the main menu.
+
+	View Settings:
+
+	    The system displays available settings categories (e.g., Account, Preferences, Notifications, Privacy).
+
+	Modify Settings:
+
+	    The user selects a category and makes desired changes.
+
+	Examples:
+
+	    Account settings: Change username, email, or password.
+
+	Preferences: Switch between light and dark mode, language options.
+
+	Notifications: Enable or disable specific notifications.
+
+	Privacy: Adjust data sharing permissions or account visibility.
+
+	Save Changes:
+
+	    The system validates inputs and saves the changes.
+
+	Confirmation: A success message is displayed to confirm that settings have been updated.
+
+	Exit: The user exits the settings page and returns to the main menu.
+
+Exceptions:
+
+	Validation Error:
+
+	    If inputs are invalid, the system displays an error message and prompts the user to correct them.
+
+	Save Failure:
+
+	    If changes fail to save due to a network issue, the system notifies the user and logs the error.
+
+Post Conditions:
+
+	User settings are successfully updated and stored in the system.
+
+![image](https://github.com/user-attachments/assets/16bf8fab-5d90-4e79-ac76-592a2abb9178)
