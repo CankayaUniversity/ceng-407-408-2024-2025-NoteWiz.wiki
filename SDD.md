@@ -998,45 +998,166 @@ Post Conditions:
 
 ![image](https://github.com/user-attachments/assets/c2ce06f8-343c-43cb-90bb-d56c7665012a)
 
-Title | Login
--- | --
-E-mail   Field | Field   where the user will enter his/her e-mail address. Accepts data only in e-mail   format.
-Password   Field | The   field where the user will enter the password. The characters are displayed   hiddenly.
-Remember   Me Checkbox | Provides   the option for the user to remember their login information.
-Sign   In Button | The   main action button that allows the user to log in.
-Google   Login Icon | Icon   that allows you to log in with a Google account.
-Sign   Up Link | Referral   link for user to create account
-Forgot   Password Link | Allows   the user to go to the reset screen when they forget their password.
+| **Field/Button**           | **Description**                                                                                  |
+|-----------------------------|--------------------------------------------------------------------------------------------------|
+| **E-mail Field**            | Field where the user will enter their e-mail address. Accepts data only in e-mail format.        |
+| **Password Field**          | The field where the user will enter their password. The characters are displayed as hidden.      |
+| **Remember Me Checkbox**    | Provides the option for the user to remember their login information.                            |
+| **Sign In Button**          | The main action button that allows the user to log in.                                          |
+| **Google Login Icon**       | Icon that allows the user to log in with a Google account.                                      |
+| **Sign Up Link**            | Referral link for the user to create an account.                                                |
+| **Forgot Password Link**    | Allows the user to go to the reset screen when they forget their password.                      |
 
 
 ### 3.3.2 Sign Up Page
 
 ![image](https://github.com/user-attachments/assets/caf357a0-a616-4c54-b4ca-0a05a4dc71a1)
 
-Title | Sign Up 
--- | --
-Username Field | Textbox for entering the user's username.
-E-mail Field | Field where the user will enter his/her e-mail address. Accepts data only in e-mail format.
-Password Field | The field where the user will enter the password. The characters are displayed hiddenly.
-Checkbox | Checkbox labeled "I have read and agree to the term of service". Users must check this box before signing up.
-Sign Up Button | Main button for account creation, highlighted in purple.
-Google Sign-Up Button | Secondary button with Google icon for signing up via Google authentication.
-Sign In Link | Text link for existing users to navigate to the login page. Label: "You already have an account? Sign in"
+| **Field/Button**           | **Description**                                                                                   |
+|-----------------------------|---------------------------------------------------------------------------------------------------|
+| **Username Field**          | Textbox for entering the user's username.                                                        |
+| **E-mail Field**            | Field where the user will enter their e-mail address. Accepts data only in e-mail format.         |
+| **Password Field**          | The field where the user will enter their password. The characters are displayed as hidden.       |
+| **Checkbox**                | Checkbox labeled "I have read and agree to the terms of service". Users must check this box before signing up. |
+| **Sign Up Button**          | Main button for account creation, highlighted in purple.                                         |
+| **Google Sign-Up Button**   | Secondary button with Google icon for signing up via Google authentication.                      |
+| **Sign In Link**            | Text link for existing users to navigate to the login page. Label: "You already have an account? Sign in." |
 
+### 3.3.3 User Profile Management page
 
+![image](https://github.com/user-attachments/assets/17c7df8d-2cd1-4ac7-a695-f18ce81e5091)
 
+| **Field/Button**          | **Description**                                                                 |
+|----------------------------|---------------------------------------------------------------------------------|
+| **Profile Picture Field**  | Option to upload, view, or update the user’s profile picture.                   |
+| **Name Field**             | Field for editing the user’s display name.                                     |
+| **Email Field**            | Editable field to update the user’s email address. Email format validation is applied. |
+| **Password Field**         | Option to reset or change the user’s password.                                 |
+| **Save Changes Button**    | Button to save any modifications made to the user profile.                     |
+| **Cancel Button**          | Button to discard all changes and return.                                      |
+| **Security Button**        | Button to go to security settings.                                             |
+| **Notification Button**    | Button to go to notification settings.                                         |
+| **Language Button**        | Button to go to language settings.                                             |
+| **Connected Accounts Field** | Field to connect other accounts with NoteWiz.                                |
 
+### 3.4.1 AI Chat Page
 
+![image](https://github.com/user-attachments/assets/3751adc0-d530-4e6e-8b21-957ffb072b8e)
 
+| **Field/Button**         | **Description**                                                                 |
+|---------------------------|---------------------------------------------------------------------------------|
+| **Chat Input Field**      | A text field where the user can type questions or input queries.                |
+| **Submit Button**         | Button to submit the query to the AI system for processing.                     |
+| **Response Display**      | Area where the system displays the AI’s responses or suggestions.               |
+| **Follow-up Options**     | Buttons or options for refining the question or asking follow-up queries.       |
+| **Exit Button**           | Button to leave the chat interface and return to the main application menu.     |
 
+### 3.3.5 Note Creation and Management
 
+#### 3.3. Note Creation and Management
 
+![image](https://github.com/user-attachments/assets/6709cd3f-bf51-4f0c-a188-0ccc2d0d70ba)
 
+| **Field/Button**           | **Description**                                                                             |
+|-----------------------------|---------------------------------------------------------------------------------------------|
+| **Title Field**             | Field where the user specifies the title of the note.                                      |
+| **Content Field**           | Text area for entering the main content of the note.                                       |
+| **Add Attachment Button**   | Button for uploading attachments, such as images, documents, or links.                     |
+| **AI Assistance Button**    | Button to enable AI-powered suggestions, including summaries or content generation.         |
+| **Save Button**             | Button to save the note to the user’s account.                                             |
+| **Cancel Button**           | Button to discard the note and return to the previous screen.                              |
 
+#### 3.3.5.2 Note Visualization 
 
+![image](https://github.com/user-attachments/assets/a081bb83-d95a-4884-bd24-2e76852d8d4b)
 
+| **Field/Button**      | **Description**                                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------|
+| **Note List**          | Displays all saved notes in a list format, showing titles, creation dates, and tags.           |
+| **Preview Pane**       | Area for previewing the content of a selected note without fully opening it.                   |
+| **Edit Button**        | Button to open a note for editing.                                                             |
+| **Delete Button**      | Button to delete a selected note. Includes a confirmation prompt before the action is executed. |
 
+### 3.3.6 Note Sharing 
 
+![image](https://github.com/user-attachments/assets/6e61a1ca-85f7-481a-95c7-40fb68fcad26)
+
+| **Feature**            | **Description**                                                                 |
+|-------------------------|---------------------------------------------------------------------------------|
+| **Share via Email**     | Enables users to send notes directly to specific email addresses.              |
+| **Generate Link**       | Creates a sharable link that can be distributed to other users.                |
+| **Set Permissions**     | Allows the user to define access permissions (e.g., view-only, edit).          |
+| **Share Confirmation**  | Notifies the user that the note has been successfully shared.                  |
+
+3.3.7 Document Upload and Processing 
+
+![image](https://github.com/user-attachments/assets/9b2e51e3-44fe-446c-b4d7-7be031d5e5da)
+
+| **Feature**              | **Description**                                                                            |
+|---------------------------|--------------------------------------------------------------------------------------------|
+| **Upload Button**         | Button to select and upload a document file (e.g., PDF, Word).                             |
+| **Processing Status**     | Displays the progress of document processing (e.g., extracting content, generating summaries). |
+| **Integration Options**   | Provides options to incorporate extracted content into a new or existing note.             |
+| **Confirmation Message**  | Notifies the user upon successful document upload and processing.                          |
+
+3.3.8 Admin Pages 
+
+#### 3.3.8.1 User Record Page 
+
+![image](https://github.com/user-attachments/assets/22a12f2f-16be-4b2b-aa99-ee99b4d9e4e4)
+
+| **Feature**            | **Description**                                                                                 |
+|-------------------------|-------------------------------------------------------------------------------------------------|
+| **User List**           | Displays all registered users along with details such as username, email, and account status.  |
+| **Search Field**        | Field to search for users by name or email.                                                    |
+| **Delete Button**       | Option to delete a user account permanently. Includes confirmation prompts.                    |
+| **Export Button**       | Button to export user records in a downloadable format.                                        |
+
+#### 3.3.8.2 User Access Control Page
+
+![image](https://github.com/user-attachments/assets/55e269e1-288b-4ae5-a0b8-a8d140b72273)
+
+| **Feature**             | **Description**                                                                             |
+|--------------------------|---------------------------------------------------------------------------------------------|
+| **Role Management**      | Allows admins to assign or modify user roles, such as admin or regular user.                |
+| **Add User Button**      | Button to register a new user in the system.                                                |
+| **Remove User Button**   | Option to remove a user from the system with necessary confirmations.                        |
+| **Save Changes Button**  | Button to apply and save all changes to user roles and permissions.                         |
+
+### 3.3.9 Forgot Password Pages 
+
+![image](https://github.com/user-attachments/assets/befbd447-0e35-4641-b779-f5de826f52b2)
+
+| **Feature**         | **Description**                                       |
+|-------------------------|-------------------------------------------------------|
+| New Password Field      | Field where the user will enter the new password.     |
+| Verify Password Field   | Field where the user will verify the new password.    |
+| Reset Password Button   | Button for resetting the password.                   |
+| Explanation Part        | Explains the new password constraints.   
+
+### 3.3.10 Settings Page 
+
+![image](https://github.com/user-attachments/assets/13035e96-b6a3-4538-bacd-95455189bd19)
+
+| **Feature**             | **Description**                                                   |
+|--------------------------|-------------------------------------------------------------------|
+| Account Settings         | Allows users to update their username, email, or password.       |
+| Theme Preferences        | Toggle between light, dark, and other themes for the application.|
+| Notification Settings    | Options to enable or disable specific notifications (e.g., email, in-app alerts). |
+| Privacy Settings         | Controls for data sharing permissions and visibility settings.    |
+| Save Changes Button      | Button to confirm and save updates to user settings.             |
+
+## 3.4 Software System Attributes
+
+### 3.4.1 Portability 
+
+NoteWiz will be designed to operate seamlessly across various devices and operating systems.
+
+●	Optimization for App Stores: The system will be optimized to meet Google Play Store requirements.
+
+●	Responsive Design: Compatibility with various screen sizes and resolutions will be ensured to deliver a consistent user experience on phones, tablets, and other devices.
+
+●	Testing Across Devices: Comprehensive testing will be conducted to ensure the application works efficiently on different hardware configurations and operating systems.
 
 
 
