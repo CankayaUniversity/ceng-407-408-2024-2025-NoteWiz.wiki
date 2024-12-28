@@ -1153,188 +1153,53 @@ Post Conditions:
 
 NoteWiz will be designed to operate seamlessly across various devices and operating systems.
 
-●	Optimization for App Stores: The system will be optimized to meet Google Play Store requirements.
+	Optimization for App Stores: The system will be optimized to meet Google Play Store requirements.
 
-●	Responsive Design: Compatibility with various screen sizes and resolutions will be ensured to deliver a consistent user experience on phones, tablets, and other devices.
+	Responsive Design: Compatibility with various screen sizes and resolutions will be ensured to deliver a consistent user experience on phones, tablets, and other devices.
 
-●	Testing Across Devices: Comprehensive testing will be conducted to ensure the application works efficiently on different hardware configurations and operating systems.
+	Testing Across Devices: Comprehensive testing will be conducted to ensure the application works efficiently on different hardware configurations and operating systems.
 
+### 3.4.2 Usability
 
+	The user interface should be intuitive and easy for users to learn to use. The design should be simple and clear, with easy-to-navigate menus and options.
 
+### 3.4.3 Adaptability
 
+	The app should be able to integrate new AI models or third-party services in future updates without major overhauls to the existing codebase.
 
+### 3.4.4 Security
 
+User data security and privacy are top priorities for NoteWiz. The system will implement advanced measures to protect sensitive user data against both accidental and malicious threats.
 
+	Two-Factor Authentication: Users will have the option to enable two-factor authentication for enhanced account security.
 
+	Role-Based Access Control: Access to sensitive user data will be restricted to authorized personnel only.
 
 
+	Regular verification processes to ensure data integrity.
 
+### 3.4.5 Reliability 
 
+NoteWiz is a productivity application designed to enhance note-taking and collaboration. As such, reliability is a critical aspect to ensure consistent user satisfaction. The system must maintain sustainable service without losing user data, including notes, tasks, and collaborative projects. To achieve this:
 
+	Regular Backups: Automatic and scheduled data backup mechanisms will be implemented to prevent data loss.
 
+	Error Recovery: In the event of system errors, automatic recovery processes will ensure users can continue their activities without significant interruption.
 
+### 3.4.6 Availability 
 
+	The system should be available 24/7 and include recovery and restart mechanisms for disaster recovery situations. High availability (HA) infrastructure will be used to minimize user waiting time.
 
+### 3.4.7 Maintainability
 
+	User Experience Preservation: Updates will be designed to avoid disrupting ongoing user activities, ensuring data integrity and a seamless experience.
 
 
+# 4 References 
 
+[1]"React - A JavaScript library for building user interfaces," React Official Documentation, [Online]. Available: https://react.dev/. [Accessed 27 Dec. 2024].
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[2]Firebase Realtime Database, Google Firebase Documentation. [Online]. Available: https://firebase.google.com/docs/database/. [Accessed: 27-Dec-2024].
 
 
 
