@@ -92,3 +92,180 @@ and cross-device syncing. NoteWiz aims to provide an all-in-one platform that el
  the specific needs of different user groups, from students to corporate teams, while maintaining a
  simple, user-friendly interface.
  
+## 1.3 Glossary
+
+| Term                       | Definition                                                                                     |
+|----------------------------|-----------------------------------------------------------------------------------------------|
+| **AI (Artificial Intelligence)**  | A branch of computer science that aims to create machines capable of performing tasks that would normally require human intelligence, such as learning, reasoning, and problem-solving. |
+| **NLP (Natural Language Processing)** | A field of AI that focuses on the interaction between computers and human language, enabling machines to understand, interpret, and generate human language. |
+| **API (Application Programming Interface)** | A set of rules and protocols that allows one software application to interact with another, enabling the integration of third-party services and functionalities. |
+| **OCR**                    | Technology that converts different types of documents, such as scanned paper documents or images, into editable and searchable data. |
+| **Cross-Device Synchronization** | The process of ensuring that data is updated and available across multiple devices in real-time, allowing users to seamlessly continue their work on different platforms. |
+| **REQ**                    | REQ is an abbreviation for the word requirement.                                              |
+
+## 1.4 References
+
+See 4 references section.
+
+## 1.5 Overview of the Document
+
+The second part of this document provides a detailed description of the functionalities of
+**NoteWiz**, an AI-powered note-taking and productivity application. Informal requirements are
+outlined, setting the context for the technical specification provided in the **Requirements**
+**Specification **chapter.
+
+**The Requirements Specification** section is designed for software developers and provides a
+detailed technical breakdown of the key features of the application, such as AI-powered question
+asking, real-time collaboration, task scheduling, and cross-device synchronization.
+
+Both sections describe the functionality of the same product, but are targeted towards different
+audiences. The first part offers a high-level overview of the application, while the second part
+delves into the technical details necessary for developers to understand and implement the
+system's functionalities.
+
+## 1.6 Version History
+
+| Version | Description                                |
+|---------|--------------------------------------------|
+| 1.0     | Initial Release                            |
+| 1.1     | Corrections and additions have been made   |
+
+# 2. OVERALL DESCRIPTION
+##  2.1 Product Perspective
+
+**NoteWiz **is an AI-powered note-taking and productivity tool designed to increase user
+productivity through advanced features such as content summarization, task planning, real-time
+collaboration, and personalized content creation. The app targets professionals, students, and
+individuals who need an organized and intelligent system for managing notes, tasks, and
+projects. By integrating artificial intelligence (AI), NoteWiz provides features such as
+AI-powered question asking and automatic task management, ensuring a productive and
+distraction-free workspace. The project is divided into several components, each aimed at
+improving different aspects of productivity:
+
+**Note Creation:** Allows users to create and organize notes with rich text formatting.
+
+**AI-powered question asking:** NoteWiz allows the user to ask a question by labeling any area on
+the note page and directing it to the AI, and if the user approves the answer, it is added as a
+drop-down item in the labeled area or added directly to the note as text.
+
+**Task Scheduling:** Helps users organize their tasks, set reminders, and track deadlines.
+
+**Cross-Device Synchronization:** Ensures that users can access their notes and tasks from any
+device.
+
+**Collaborative Note Sharing:** NoteWiz Ensures users can share notes with each other.
+
+### 2.1.1. Development Methodology
+
+For the development of **NoteWiz**, the team has chosen **Agile **methodology, focusing on an
+iterative and incremental approach to development. Agile ensures continuous feedback, which is
+essential for improving the application as it evolves. The development process will be divided
+into short cycles, or **sprints**, each lasting approximately 2 weeks. Every sprint will have defined
+tasks with specific goals to be achieved.
+
+Each sprint will follow these key phases:
+
+    1. **Sprint Planning:** Tasks are identified and prioritized based on importance and customer requirements.
+
+    2. **Development & Testing:** The development team works on implementing features and functionalities, while the testing team ensures that all aspects of the app meet quality standards.
+
+    3. **Review & Feedback:** At the end of each sprint, the work completed is reviewed and feedback is provided to ensure the project is on track.
+
+    4. **Deployment:** Modules that are fully tested and functional are deployed to the live environment.
+
+Scrum methodology is particularly suitable for **NoteWiz** due to its ability to adapt to changes
+quickly, ensuring timely delivery and the ability to incorporate ongoing feedback from
+stakeholders.
+
+## 2.2 User Characteristic
+### 2.2.1. Participants
+
+* Participants must be professionals, students, or individuals who are seeking to organize
+* and manage their work using NoteWiz.
+
+* Participants should have basic knowledge of note-taking, task management, and AI
+* functionalities.
+
+* Participants must be able to use mobile or tablet devices for accessing the application.
+
+#### 2.2.1.1 What can users do?
+
+**User Registration and Login:**
+
+    The system allows users to sign up by creating an account.
+
+    Users can log in to the system using their credentials.
+
+    Users can log out securely when their session is complete.
+
+**Profile Management:**
+
+    Users can update their profile information (e.g., name, email, etc.).
+
+    Users can change their password to ensure account security.
+
+**Note Create and Management:**
+
+    Users can create new notes to store information.
+
+    Existing notes can be edited by the user.
+
+    Users can delete notes they no longer need.
+
+    Notes can be organized for better usability and access.
+
+**Document Submission:**
+
+    Users can upload and send documents to the system.
+
+**Theme Switching:**
+
+    Users can toggle between dark mode and light mode based on their preference.
+
+**Interactions with Other Users:**
+
+    Users can send notes to other users within the system.
+
+    Users can add other users as friends.
+
+    Users can remove friends from their friend list.
+
+**Interaction with AI Assistant:**
+
+    Users can communicate and interact with an AI assistant integrated into the system for various tasks.
+
+### 2.2.2. Admin
+
+* Admins must have an advanced understanding of how **NoteWiz **works, including its AI functionalities and real-time collaboration features.
+
+* Admins should be familiar with the system’s backend for managing user permissions, content sharing, and system configurations.
+
+* Admins must have knowledge of security protocols and user authentication processes.
+
+* Admins should be able to assist users with troubleshooting and guide them through advanced features.
+
+#### 2.2.2.1 What can Admin do?
+
+**Admin Registration and Login:**
+
+* The system allows users to sign up by creating an account.
+
+* Users can log in to the system using their credentials.
+
+* Users can log out securely when their session is complete.
+
+**Authentication and Record Review:**
+
+* The system authenticates user identities to ensure security.
+
+* Administrators or authorized personnel can review user records for maintenance or
+* oversight.
+
+**Log Management:**
+
+* The system generates and manages logs for user activities and system operations.
+
+**System Maintenance:**
+
+* The system performs maintenance tasks to ensure smooth operations, such as optimizing
+* performance and cleaning up unnecessary data.
