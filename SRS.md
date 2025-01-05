@@ -269,3 +269,114 @@ stakeholders.
 
 * The system performs maintenance tasks to ensure smooth operations, such as optimizing
 * performance and cleaning up unnecessary data.
+
+## 2.3 Operations
+
+**User Registration and Login:**
+
+* Users can register and log in to the system using their email or Google accounts. The
+system supports secure authentication via an external authentication API.
+
+**Note Creation and Management:**
+
+* Users can create, edit, organize, and delete notes. Notes can be categorized and tagged for
+easier retrieval.
+
+**Document Upload and Processing:**
+
+* Users can upload documents (e.g. PDFs, Word files, and images) for AI-powered
+questioning. Unsupported formats will trigger an error message with appropriate
+feedback.
+
+**Task Scheduling and Management:**
+
+* Users can create tasks, set deadlines, and receive notifications for upcoming deadlines.
+Tasks can be prioritized based on urgency.
+
+**Data Update and Deletion:**
+
+* Users can update or delete their personal information entered during registration. They
+can also delete notes, tasks, and uploaded documents when no longer needed.
+
+**Real-Time Collaboration:**
+
+* Users can invite collaborators to shared notes and tasks, enabling real-time editing and
+commenting.
+
+**Profile Management:**
+
+* Users can update their mood status, view the last note or task they interacted with, and
+manage their preferences from the profile section.
+
+**AI-powered question asking:**
+
+* NoteWiz allows the user to ask a question by labeling any area on the note page and
+directing it to the AI, and if the user approves the answer, it is added as a drop-down item
+in the labeled area or added directly to the note as text.
+
+**Cross-Device Synchronization:**
+
+* Data, including notes, tasks, and settings, will be synced across devices in real-time for
+seamless access.
+
+**Note Visualization in Operations:**
+
+* When a user creates or updates a note, the application generates an automatic cover
+image that serves as a visual representation. Users can view these covers in the notes
+overview section and use them for quick identification.
+
+# 3. REQUIREMENTS SPECIFICATION
+
+## 3.1 External Interface Requirements
+
+### 3.1.1. User interfaces
+
+The user interface (UI) is designed to be intuitive, simple, and easy to navigate. Key UI
+components include:
+
+**Home Screen:** 
+* Provides quick access to recently opened notes, tasks, and collaborative
+projects. Figure 2, Figure 3, Figure 4
+
+**Login:**
+* Allows users to securely log in to their NoteWiz account using their credentials
+(email and password).Figure 1
+
+**Sign Up:** 
+* New users can quickly sign up for an account and create a new user profile by
+entering their email and password.Figure 1
+
+**Forgot/Change Password :** 
+* If a user forgets their password, they can easily recover it by
+receiving a password reset link via email. This feature provides secure access to the
+application while preventing unauthorized account access.Figure 1
+
+**Note Creation:** 
+* Users can easily create and edit notes with a minimalist text editor.
+Figure 4,Figure 3
+
+**Task Management Interface:** 
+* Users can create, update, and track tasks with an
+integrated calendar and reminder system.
+
+**Collaborative Note Sharing:** 
+* Users can share notes with each other. Figure 2
+
+**Settings:** 
+* Allows users to customize the app's appearance (e.g., Light/Dark Mode),
+manage their account settings, and adjust notification preferences. Figure 5
+
+**Interaction with AI interface:**
+
+* NoteWiz allows the user to click on the AI Tool item, label the desired area on the note page, direct it to the artificial intelligence and ask questions, and if the user approves the answer, it can be added to the labeled area as a pop-up item or added directly to the note as text. Figure 6,Figure 7
+
+**Upload Document:** 
+* Allows users to upload various document types (e.g., PDF, DOCX,
+images) for processing. The uploaded files can be used for AI-powered summarization,
+note creation, or question-answering. Figure 7
+
+**Note Visualization:** 
+* When users create a new note, the system automatically generates a
+visual cover for the note, which is displayed as a thumbnail on the notes list screen. This
+visual element improves the user’s ability to quickly identify and organize notes.Figure 4
+
