@@ -572,4 +572,100 @@ notes.
 
 ![image](https://github.com/user-attachments/assets/9bb42d43-adbf-4ed7-a277-dc47d5d28434)
 
+### 3.2.1 NoteWiz User Authentication and Account Management
 
+#### 3.2.1.1 Log In and Sign up
+
+The login and registration feature allows authorized users to securely access NoteWiz. This
+feature provides a personalized and secure experience by verifying user credentials before
+granting access.
+
+**Sequence of Actions:**
+
+* **1- System: Check if the user has an account.**
+
+* * Yes: Proceed to the login process.
+
+* * No: Direct the user to the sign-up tab.
+
+* **2- User: Enters sign-up information (if not already registered).**
+
+* * System: Validate the input data for accuracy and completeness (e.g., valid email format, strong password).
+
+* * System: Check if the email is already associated with an existing account.
+
+* * System: If validation passes, create a new user account and send a confirmation email or message to the provided address.
+
+* * System: If validation fails, display an error message and prompt the user to correct the input.
+
+* * If everything is correct,system display the login page
+
+* **3- System: Displays the login page.**
+
+* **4- User: Inputs login credentials.**
+
+* **5- The system checks if the credentials are correct**
+
+* * If the credentials are correct, show the main page.
+
+* * If incorrect, display an error message.
+---
+
+**Associated Functional Requirements:**
+
+* REQ-1: Users should be able to sign up with their email and a password.
+
+* REQ-2: Passwords must meet security criteria, including minimum length, inclusion of special
+characters, and resistance to dictionary attacks.
+
+* REQ-3: The system should provide error messages that guide users in correcting any issues with
+their input (e.g., “Email already in use” or “Password is too weak”).
+
+* REQ-4: The system must ensure that email addresses are unique and not already in use.
+
+* REQ-5: The system should require users to verify their email address by sending a confirmation
+link or code.
+
+* REQ-6: Users should input valid login credentials to access the main page.
+
+* REQ-7: The system should display an error message if login credentials are invalid.
+
+* REQ-8: Users should be able to log out whenever they want
+
+* REQ-9: Logged in users should stay logged in unless they logged out (closing the app should not
+log out the users). The login screen should be skipped for already logged in users.
+
+* REQ-10: Optional fields for user profile information (e.g., phone number, date of birth) should
+be clearly marked and not mandatory for account creation.
+
+![image](https://github.com/user-attachments/assets/aed9f010-f4f0-4d47-b677-240e66760802)
+
+#### 3.2.1.2 Forgot/Change password
+
+The system will allow users to securely update their passwords to ensure account security. This
+feature will allow users to regularly update their credentials or recover access in case they forget
+their password.
+
+**Process Sequence:**
+
+    * Change Password
+
+        1. System: Displays the "Change Password" option in the account settings.
+
+        2. User: Taps on "Change Password".
+
+        3. System: Prompts the user to enter their current password, new password, and the new password again for confirmation.
+
+        4. User: Enters the current password and new password.
+
+        5. System: Verifies that the entered current password matches the password stored in the system.
+
+        6. System: If the entered password does not match and the verification attempt fails multiple times, temporarily locks the account for security reasons and notifies the user about the lockout.
+
+        7. System: Ensures the new password meets the required security criteria (e.g., minimum length, special characters).
+
+        8. System: If the verification is valid, updates the password and displays a confirmation message.
+
+        9. System: If the verification fails, displays an error message indicating which criteria were not met (e.g., password too short, missing characters) and prompts the user to try again.
+
+        10. System: Optionally suggests a strong password or provides password strength feedback to the user during the process.
