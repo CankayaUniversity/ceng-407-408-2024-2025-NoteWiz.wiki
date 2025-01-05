@@ -401,4 +401,28 @@ and distraction-free experience.
 
 Figure 4- Home Page -Note Visualization-Note creation
 
+---
+
+**Figure 5 - Settings-theme selections:**
+
+![image](https://github.com/user-attachments/assets/2d8eb2fc-949e-4729-b978-6b96c8b1d54f)
+
+![image](https://github.com/user-attachments/assets/8e34716a-ac7e-4035-8b77-30c8d64b035f)
+
+![image](https://github.com/user-attachments/assets/918d3c73-6c33-4f2f-af7a-0b8722e1866a)
+
+![image](https://github.com/user-attachments/assets/bc37f9e8-ff62-4e6a-b257-b8f468059195)
+
+---
+
+![image](https://github.com/user-attachments/assets/f15c161d-cf6d-49f3-8a1b-14ddac27338f)
+
+**Figure 6-Asking questions directly from notes**
+
+
+![image](https://github.com/user-attachments/assets/7777a471-bcd8-4ec6-81a6-d81699001d29)
+
+**Figure 7- Asking questions about the document in the note**
+
+
 
