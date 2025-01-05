@@ -648,7 +648,7 @@ their password.
 
 **Process Sequence:**
 
-    * Change Password
+* **Change Password**
 
         1. System: Displays the "Change Password" option in the account settings.
 
@@ -669,3 +669,113 @@ their password.
         9. System: If the verification fails, displays an error message indicating which criteria were not met (e.g., password too short, missing characters) and prompts the user to try again.
 
         10. System: Optionally suggests a strong password or provides password strength feedback to the user during the process.
+
+* **Forgot Password**
+
+        1. System: Displays the "Forgot Password?" option on the login page.
+        2. User: Taps on "Forgot Password?".
+        3. System: Prompts the user to enter their registered email address for recovery.
+        4. User: Enters the registered email address.
+        5. System: Sends a password reset link or verification code to the provided email address.
+        6. User: Clicks on the link or enters the verification code received.
+        7. System: Verifies the link/code and prompts the user to enter a new password.
+        8. User: Enters the new password and confirms it.
+        9. System: Verifies that the new password meets the required security criteria.
+        10. System: If valid, updates the password and displays a confirmation message. If invalid, prompts the user to try again.
+        11. System: Optionally suggests a strong password or provides feedback to ensure the password is secure.
+
+---
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system should verify the user’s current password before allowing any changes to the password.
+
+* REQ-2: The system must provide password strength feedback during both the password change and recovery process to ensure users create secure passwords.
+
+* REQ-3: The system should prevent the last X passwords from being reused repeatedly to enhance security and prevent reuse of old passwords.
+
+* REQ-5: If multiple attempts to change the password fail, the system should temporarily lock the account for a specified period of time and notify the user to prevent unauthorized access.
+
+* REQ-6: The system should allow the user to securely reset their password through email or SMS verification if they are locked out due to unsuccessful attempts.
+
+* REQ-8: The system should provide the user with a secure way to reset their password if they forget it, using a verification link or code sent to their registered email address.
+
+* REQ-5: Users must be able to reset their password securely by following the password recovery steps provided by the system.
+
+* REQ-7: The system should display a confirmation message once the password has been successfully updated, both for password changes and password recovery.
+
+### 3.2.2 Note Creation and Management
+
+NoteWiz app allows users to easily create, manage, and edit notes. It supports features like
+adding media attachments and asking questions about notes with AI collaboration. Notes are
+securely shared and accessible across devices.
+
+**Process Sequence:**
+
+* ● Process Order:
+
+* ● System: Displays the option to "Create a New Note" in the UI.
+
+* ● User: Clicks "Create a New Note."
+
+* ● System: Prompts the user to enter a title, content, and optionally add tags or categories.
+
+* ● User: Enters the title and content of the note.
+
+* ● System: Saves the note to the user's account and displays a confirmation message saying "The note was created successfully."
+
+* ● User: Adds optional additional formatting or attachments to the note (e.g., images, links).
+
+* ● System: Saves additional changes and updates the note in the user's list.
+
+* ● System: Creates an image for the cover of the user's note by the AI that is related to the note's content.
+
+* ● User: Can ask the AI questions about the note or attachments they added to the note.
+
+* ● System: Responds to the user's question with the AI assistant.
+
+* ● User: If the user approves the AI assistant's answer, they can add it to the area labeled as a pop-up item or add it directly to their note as text
+
+* ● System: If the user approves the note, the system adds the AI assistant's answer to the note as a pop-up item
+
+* ● System: If the user approves the note, the system adds the AI assistant's answer to the note as text
+
+* ● System: Allows the user to view, edit, or delete the note from the note list. User: If the user decides to share the note, they tap the "Share" button.
+
+* ● System: Prompts the user to choose who to share the note with.
+
+* ● User: Shares the desired note with the selected recipients.
+
+* ● System: Sends the note to the selected recipients.
+
+* ● System: If the user decides to delete a note, a confirmation message ("Are you sure you want to delete this note?") is displayed.
+
+* ● User: Confirms the deletion and the system removes the note from the account.
+
+---
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system should allow users to create a new note by providing a title and content.
+
+* REQ-2: Users should be able to edit existing notes, including the ability to change the title, content.
+
+* REQ-3: Users should be able to add attachments (e.g., images, links) to notes.
+
+* REQ-4: The system should be able to respond to user questions with AI support.
+
+* REQ-5: The system should allow users to delete notes with a confirmation prompt to prevent accidental deletion.
+
+* REQ-6: Notes should be securely stored in the user's account and accessible from multiple devices after logging in.
+
+* REQ-7: The system should dynamically update the user’s list of notes after notes are created, edited, or deleted.
+
+* REQ-8: The system should allow users to share their notes with other users via email, link, or app with appropriate privacy controls.
+
+* REQ-9: The system should provide users with control over sharing settings (e.g., view-only or editable access).
+
+* REQ-10: Users should be notified when their notes are successfully shared or if there are any problems with the sharing process.
+
+![image](https://github.com/user-attachments/assets/7d8de68c-c42d-4cf1-a4ef-9bbb7c386e38)
+
+
