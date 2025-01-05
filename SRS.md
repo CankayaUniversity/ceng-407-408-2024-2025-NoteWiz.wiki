@@ -979,7 +979,7 @@ securely stores user data to prevent unauthorized access.
 
 ### 3.3.1. Portability
 
-**NoteWiz ** will be designed to operate seamlessly across various devices and operating
+**NoteWiz** will be designed to operate seamlessly across various devices and operating
 systems.
 
 **Optimization for App Stores:**
@@ -994,3 +994,75 @@ systems.
 
     Comprehensive testing will be conducted to ensure the application works efficiently on different hardware configurations and operating systems.
 
+### 3.3.2. Usability
+
+The user interface should be intuitive and easy for users to learn to use. The design should
+be simple and clear, with easy-to-navigate menus and options.
+
+### 3.3.3. Adaptability
+
+The app should be able to integrate new AI models or third-party services in future updates
+without major overhauls to the existing codebase.
+
+### 3.3.4. Security
+
+User data security and privacy are top priorities for NoteWiz. The system will
+implement advanced measures to protect sensitive user data against both accidental and
+malicious threats.
+
+* ● Two-Factor Authentication: Users will have the option to enable two-factor authentication for enhanced account security.
+
+* ● Role-Based Access Control: Access to sensitive user data will be restricted to authorized personnel only.
+
+* ● Regular verification processes to ensure data integrity.
+
+### 3.3.5 Reliability
+
+NoteWiz is a productivity application designed to enhance note-taking and collaboration.
+As such, reliability is a critical aspect to ensure consistent user satisfaction. The system must
+maintain sustainable service without losing user data, including notes, tasks, and collaborative
+projects. To achieve this:
+
+**Regular Backups:** 
+
+    Automatic and scheduled data backup mechanisms will be implemented to prevent data loss.
+
+**Error Recovery:**
+
+    In the event of system errors, automatic recovery processes will ensure users can continue their activities without significant interruption.
+
+### 3.3.6 Availability
+
+The system should be available 24/7 and include recovery and restart mechanisms for
+disaster recovery situations. High availability (HA) infrastructure will be used to minimize user
+waiting time.
+
+### 3.3.7 Maintainability
+
+**User Experience Preservation:** Updates will be designed to avoid disrupting ongoing
+user activities, ensuring data integrity and a seamless experience.
+
+## 3.4 Safety Requirements
+
+**Data Security:**
+
+    All user data must be encrypted during transmission and storage. The app must comply with data privacy laws and regulations, including GDPR and CCPA.
+
+**Privacy:**
+
+    The app should allow users to delete their data upon request, and it must not store sensitive data for longer than necessary. User conversations will be deleted after a specified period.
+
+# 4.REFERENCES
+
+[1] OCR: Optical Character Recognition," IEEE Dataport, [Online]. Available:
+https://ieee-dataport.org/keywords/ocr-optical-character-recognition. [Accessed: Dec. 3,
+2024].
+
+[2] A. Jo, "How to Build a Native OpenAI Integration," Paragon Blog, [Online]. Available:
+https://www.useparagon.com/blog/how-to-build-a-native-openai-integration. [Accessed:
+05-Dec-2024].
+
+[3] T. T. Chamiss, "Mobile App Security: Safeguarding User Data and Privacy," Cardinal Peak
+Blog, [Online]. Available:
+https://www.cardinalpeak.com/blog/mobile-app-security-safeguarding-user-data-and-privacy.
+[Accessed: 22-Nov-2024].
