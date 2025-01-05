@@ -336,47 +336,69 @@ components include:
 
 **Home Screen:** 
 * Provides quick access to recently opened notes, tasks, and collaborative
-projects. Figure 2, Figure 3, Figure 4
+projects. **Figure 2** , **Figure 3** , **Figure 4**
 
 **Login:**
 * Allows users to securely log in to their NoteWiz account using their credentials
-(email and password).Figure 1
+(email and password). **Figure 1**
 
 **Sign Up:** 
 * New users can quickly sign up for an account and create a new user profile by
-entering their email and password.Figure 1
+entering their email and password. **Figure 1**
 
 **Forgot/Change Password :** 
 * If a user forgets their password, they can easily recover it by
 receiving a password reset link via email. This feature provides secure access to the
-application while preventing unauthorized account access.Figure 1
+application while preventing unauthorized account access. **Figure 1**
 
 **Note Creation:** 
 * Users can easily create and edit notes with a minimalist text editor.
-Figure 4,Figure 3
+**Figure 4 **, **Figure 3**
 
 **Task Management Interface:** 
 * Users can create, update, and track tasks with an
 integrated calendar and reminder system.
 
 **Collaborative Note Sharing:** 
-* Users can share notes with each other. Figure 2
+* Users can share notes with each other. **Figure 2**
 
 **Settings:** 
 * Allows users to customize the app's appearance (e.g., Light/Dark Mode),
-manage their account settings, and adjust notification preferences. Figure 5
+manage their account settings, and adjust notification preferences. **Figure 5**
 
 **Interaction with AI interface:**
 
-* NoteWiz allows the user to click on the AI Tool item, label the desired area on the note page, direct it to the artificial intelligence and ask questions, and if the user approves the answer, it can be added to the labeled area as a pop-up item or added directly to the note as text. Figure 6,Figure 7
+* NoteWiz allows the user to click on the AI Tool item, label the desired area on the note page, direct it to the artificial intelligence and ask questions, and if the user approves the answer, it can be added to the labeled area as a pop-up item or added directly to the note as text. **Figure 6** , **Figure 7**
 
 **Upload Document:** 
 * Allows users to upload various document types (e.g., PDF, DOCX,
 images) for processing. The uploaded files can be used for AI-powered summarization,
-note creation, or question-answering. Figure 7
+note creation, or question-answering. **Figure 7**
 
 **Note Visualization:** 
 * When users create a new note, the system automatically generates a
 visual cover for the note, which is displayed as a thumbnail on the notes list screen. This
-visual element improves the user’s ability to quickly identify and organize notes.Figure 4
+visual element improves the user’s ability to quickly identify and organize notes. **Figure 4**
+
+These features will be seamlessly integrated into the **NoteWiz ** interface, providing users with
+powerful tools for quick content review and detailed question answering. The goal is to make it
+as intuitive as possible for users to access these advanced AI features while maintaining a clean
+and distraction-free experience.
+
+![image](https://github.com/user-attachments/assets/21ca6c3c-14a0-4321-abb4-4124b7df7d14)
+
+**Figure 1-Log In-Sign up-Forgot your password**
+
+![image](https://github.com/user-attachments/assets/6d0a5e5b-731a-43c3-9e7a-068483d43e12)
+
+**Figure 2- Home Page -Also showm note sharing**
+
+![image](https://github.com/user-attachments/assets/9245da0b-45cc-410e-9c85-f964b4d2327a)
+
+**Figure 3-Home screen- create note and other option**
+
+![image](https://github.com/user-attachments/assets/e9617631-5a6e-4995-9798-ec14dcd30f1d)
+
+Figure 4- Home Page -Note Visualization-Note creation
+
 
