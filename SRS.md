@@ -778,4 +778,112 @@ securely shared and accessible across devices.
 
 ![image](https://github.com/user-attachments/assets/7d8de68c-c42d-4cf1-a4ef-9bbb7c386e38)
 
+### 3.2.3 AI-powered question asking:
 
+NoteWiz allows the user to ask a question by labeling any area on the note page and
+directing it to the AI, and if the user approves the answer, it is added as a drop-down item in the
+labeled area or added directly to the note as text.
+
+**Process Sequence:**
+
+    1. System: Displays the "AI Tool" option on the note page.
+
+    2. User: Clicks on the "AI Tool" option.
+
+    3. System: Allows the user to label a specific area on the note page.
+
+    4. User: Labels the desired area for AI input.
+
+    5. System: Separates the labeled area from the rest of the note and prepares it for AI processing.
+
+    6. User: Enters a prompt or query related to the labeled content.
+
+    7. System: Processes the prompt using the AI and generates a response.
+
+    8. System: Displays the AI-generated response to the user.
+
+    9. User: Reviews the response.
+
+        ○ If satisfied, the user approves the response.
+
+        ○ If not satisfied, the user may provide feedback or refine the prompt.
+
+    10. System: Upon user approval:
+
+        ○ Allows the user to add the response as a pop-up element in the labeled area.
+
+        ○ Or directly integrates the response as text into the note.
+
+    11. System: Saves the updated note and notifies the user that the changes have been saved successfully.
+
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system must provide an option for users to label specific areas on the note for AI processing.
+
+* REQ-2: The system must allow users to input prompts or queries for AI evaluation based on the labeled content.
+
+* REQ-3: The AI must generate relevant responses based on user input and present them in an easily readable format.
+
+* REQ-4: Users must be able to review and approve AI responses before adding them to the note.
+
+* REQ-5: The system should support adding AI responses as either pop-up elements or inline text within the note.
+
+* REQ-6: All updates made to the note must be saved automatically, ensuring no data loss.
+
+* REQ-7: The system should allow users to refine their prompts and request updated responses from the AI if needed.
+
+* REQ-8: The system must notify users of successful updates to their notes after changes are made.
+
+![image](https://github.com/user-attachments/assets/bd58c6d4-2dfe-402e-bf6f-9eef869b32bf)
+
+### 3.2.4 Task Management
+
+The system enables users to create, edit, and prioritize tasks efficiently. Tasks can be
+associated with deadlines and categorized for better organization. Users can integrate tasks with
+a calendar and set reminders to track their progress.
+
+**Process Sequence:**
+
+    1. User: Creates or edits a task.
+
+    2. System: Saves the task and updates the task list.
+
+    3. User: Sets a deadline and a reminder for the task.
+
+    4. System: Integrates the task into the calendar and triggers reminders at the set times.
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system must support task creation and editing with deadlines.
+
+* REQ-2: Users must be able to categorize and prioritize tasks.
+
+* REQ-3: The system should provide calendar integration for task tracking.
+
+* REQ-4: Users should receive reminders for tasks based on their settings.
+
+### 3.2.5 Cross-Platform Accessibility
+
+Users can access their accounts from multiple devices, ensuring seamless data
+synchronization and continuity across platforms.
+
+**Process Sequence:**
+
+    1. User: Logs into their account on a new device.
+
+    2. System: Authenticates the user’s credentials.
+
+    3. System: Synchronizes all user data (notes, tasks, settings) from the cloud to the device.
+
+    4. User: Makes changes (e.g., edits a note or completes a task).
+
+    5. System: Automatically syncs these changes to all other logged-in devices in real time.
+
+**Relevant Functional Requirements:**
+
+* ● REQ-1: The system must synchronize user data across multiple devices in real time.
+
+* ● REQ-2: The system must provide secure, encrypted connections during data synchronization.
+
+### 3.2.6 Note Sharing
