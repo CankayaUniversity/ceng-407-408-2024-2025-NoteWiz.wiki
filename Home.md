@@ -1,4 +1,5 @@
-# NoteWiz: AI-Powered Digital Note-Taking Tool
+<h1 align="center">NoteWiz: AI-Powered Digital Note-Taking Tool</h1>
+
 
 ### Project Description
 
