@@ -425,4 +425,151 @@ Figure 4- Home Page -Note Visualization-Note creation
 **Figure 7- Asking questions about the document in the note**
 
 
+### 3.1.2. Hardware interfaces 
+
+This application is a mobile app and will be coded for Android. However, supported updates
+for IOS will be added later.
+
+#### 3.1.2.1 Output Devices
+
+**Display:** SenseAI should be able to render the user interface on the mobile device's screen,
+utilizing the available screen resolution and aspect ratio.
+
+#### 3.1.2.2 Network Connectivity
+
+NoteWiz will require access to the device's internet connection to communicate with
+external services
+
+### 3.1.3. Software interfaces
+
+The app will interact with multiple third-party services and software interfaces, including:
+
+**AI APIs:** Integrated APIs for summarizing content, answering questions, creating visuals.
+
+* A user interface that analyzes data from users and provides feedback and
+suggestions. This interface is used to integrate with AI APIs, such as answering
+questions and creating a cover image based on the content of the note. API
+interfaces enhance the user experience by extending the functionality of NoteWiz.
+They are necessary for client and server communication.
+
+**Cross-Platform Syncing:** 
+
+* The app will sync notes and tasks across devices using cloud
+services to ensure seamless user experience.
+
+**Authentication API:** 
+
+* For secure user sign-in via Google or email/password login.
+
+**Operating System (OS):**
+
+* The app is built using the Flutter framework and relies on
+Android and iOS as primary operating systems. The minimum versions required for
+Android devices are Android 10 (API level 29) and iOS 13.0 for iOS devices. These
+versions ensure that the app has access to modern system APIs required for critical
+features.
+
+**Database Interface: **
+
+An interface where user data is stored and queried. This interface
+securely stores user interactions and other important information, and provides quick
+access when needed. The database interface is critical for managing and analyzing user
+data.
+
+* Each note’s metadata will include a generated cover image stored as part of the
+note's record. This image will be used to visually display the note in the
+application interface.
+
+**User Interface**: 
+
+* This is the interface through which users interact with NoteWiz. This
+interface takes various inputs from the user, such as text input. It will be developed with a
+user-friendly design, so that users can easily communicate with NoteWiz.
+
+### 3.1.4. Communications interfaces
+
+**NoteWiz ** will use secure communication protocols to ensure the confidentiality and integrity
+of user data. Key communication features include:
+
+* **Real-Time Syncing:** Firebase will handle real-time updates, ensuring data such as notes,
+tasks, and projects are synced immediately across devices.
+
+* **RESTful APIs:** For communication between the app and backend servers, facilitating
+efficient data exchange.
+
+* **User Authentication:** Google Authentication API will be used for secure login and
+account management.
+
+* **Third-Party Integrations:** The app will integrate with external APIs to enhance
+functionality.
+
+The device should have access to a stable internet connection, Wi-Fi, or mobile data, to use all
+the functionalities.
+
+## 3.2 Functional Requirements
+
+In this section, the functional requirements for the NoteWiz project are outlined based on the
+system's features and the primary services it offers. The following list is derived from the
+provided use case diagram, showing the users and their operations at a high level
+
+* The system shall allow users to sign up and log in securely using email and password
+credentials.
+
+* The system shall provide a "Forgot Password" option to allow users to reset their
+password.
+
+* Users shall have the ability to log out of the application.
+
+* Users shall be able to edit their profile information, such as name, email, and profile
+picture.
+
+* Users shall have the option to switch between dark mode and light mode to customize
+their viewing experience.
+
+* The system shall allow users to create new notes.
+
+* Users shall have the ability to:
+
+* * Edit existing notes.
+
+* * Delete notes they no longer need.
+
+* * Organize notes into folders or categories.
+
+
+* The system shall provide a search functionality to find notes by title or content.
+
+* Users shall be able to send documents or files to the system and attach them to specific
+notes.
+
+* The system shall allow users to interact with other users by:
+
+* * Sending notes to friends.
+
+* * Adding friends to their contact list.
+
+* * Deleting friends from their contact list.
+
+*  The system shall include an AI assistant to assist users in managing their notes.
+
+* Users shall be able to interact with the AI assistant to:
+
+* * Retrieve summarized content from notes.
+
+* * Get suggestions for organizing notes.
+
+* * Ask general questions related to note-taking or system usage.
+
+* The system shall allow administrators to:
+
+* * Authenticate user actions for security purposes.
+
+* * Review user records to resolve any issues.
+
+* * Manage and create system logs to monitor activities.
+
+* The system shall support regular system maintenance to ensure stability and security.
+
+![image](https://github.com/user-attachments/assets/9bb42d43-adbf-4ed7-a277-dc47d5d28434)
+
 
