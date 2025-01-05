@@ -887,3 +887,110 @@ synchronization and continuity across platforms.
 * ● REQ-2: The system must provide secure, encrypted connections during data synchronization.
 
 ### 3.2.6 Note Sharing
+
+Users can share notes with others, enabling seamless collaboration on projects or information
+sharing.
+
+Users can send their notes directly to other users through the application without creating a
+separate copy.
+
+**Process Sequence:**
+
+    1. User: Selects a note and clicks the "Send Note" button.
+
+    2. System: Prompts the user to choose a recipient from their contact list or enter the recipient’s email/username.
+
+    3. User: Confirms the recipient and sends the note.
+
+    4. System: Sends the note to the recipient via the app’s internal messaging system.
+
+    5. Recipient: Receives the note in their inbox and can view it within their account.
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system must allow users to send notes directly to other users within the application.
+
+* REQ-2: The system should notify recipients of incoming notes.
+
+* REQ-3: Sent notes should retain all content, including attachments and formatting.
+
+### 3.2.7 Document Upload and Processing
+
+Enables users to upload documents such as PDFs, DOCX files, or images for analysis. Uploaded
+documents can be summarized, have text extracted, or be used for Q&A purposes.
+
+**Process Sequence:**
+
+    1. User: Uploads a document.
+
+    2. System: Processes the document for Q&A.
+
+    3. User: Reviews the processed output and integrates it into notes or tasks if desired.
+
+**Relevant Functional Requirements:**
+
+* ● REQ-1: The system must support uploads of common document formats (PDF, DOCX, images).
+
+* ● REQ-2: Documents should be processed for Q&A.
+
+* ● REQ-3: Users must be able to integrate processed content into their notes
+
+### 3.2.8 Note Creation and Visualization
+
+For every new note, the system generates a unique visual representation (e.g., a color-coded or
+image-based cover). These covers help users quickly identify notes in the list view.
+
+**Process Sequence:**
+
+    1. User: Creates a new note.
+
+    2. System: Automatically generates a visual cover for the note based on its content or metadata.
+
+    3. System: Displays the cover in the notes list view.
+
+**Relevant Functional Requirements:**
+
+* REQ-1: The system must generate visual covers for each new note.
+
+* REQ-2: Covers must be customizable or regenerable based on user preference.
+
+* REQ-3: Covers should be displayed alongside notes in the list view.
+
+### 3.2.9 User Authentication and Security
+
+Users can log in securely using their email or Google accounts. The system encrypts and
+securely stores user data to prevent unauthorized access.
+
+**Process Sequence:**
+
+    1. User: Logs in using email or Google account.
+
+    2. System: Authenticates the credentials and grants access.
+
+    3. System: Encrypts and securely stores user data.
+
+**Relevant Functional Requirements:**
+
+* ● REQ-1: The system must support authentication via email and Google accounts.
+* ● REQ-2: All user data must be encrypted both in transit and at rest.
+* ● REQ-3: The system should log out users after a period of inactivity for security purposes.
+
+## 3.3 Software System attributes
+
+### 3.3.1. Portability
+
+**NoteWiz ** will be designed to operate seamlessly across various devices and operating
+systems.
+
+**Optimization for App Stores:**
+
+    The system will be optimized to meet Google Play Storerequirements.
+
+**Responsive Design:**
+
+    Compatibility with various screen sizes and resolutions will be ensured to deliver a consistent user experience on phones, tablets, and other devices.
+
+**Testing Across Devices:**
+
+    Comprehensive testing will be conducted to ensure the application works efficiently on different hardware configurations and operating systems.
+
