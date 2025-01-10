@@ -1,0 +1,1 @@
+[Project Report Page PDF](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/blob/main/CENG_407_Project_Report.pdf)
