@@ -36,7 +36,7 @@ NoteWiz aims to make the note-taking process smarter and more effective, becomin
 - [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/wiki/Project-Work-Plan)
 - [SDD](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/wiki/SDD)
 - [SRS](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/wiki/SRS)
-- [Final Report]
+- [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-NoteWiz/blob/main/CENG_407_Project_Report.pdf)
 
 ---
 
