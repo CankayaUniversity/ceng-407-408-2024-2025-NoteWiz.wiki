@@ -10,6 +10,7 @@
 8. [Security and Privacy in Note Applications](#security-and-privacy-in-note-applications)  
 9. [Contributions of NoteWiz](#contributions-of-notewiz)  
 10. [Conclusion and Future Directions](#conclusion-and-future-directions)  
+11. [References](#referencec)  
 
 ---
 
@@ -79,3 +80,9 @@ NoteWiz stands out in the AI-powered note-taking space by offering a unique comb
 
 ## Conclusion and Future Directions
 In conclusion, AI has the potential to revolutionize the way we take and manage notes. Applications like NoteWiz, which combine intelligent summarization, real-time collaboration, and robust security features, are paving the way for a new era of productivity tools. Looking forward, the integration of additional features such as voice-to-text capabilities, enhanced image-based summarization, and expanded privacy controls will further solidify NoteWiz’s place in the digital workspace. As AI technologies continue to evolve, NoteWiz aims to stay at the forefront of innovation, providing users with the tools they need to stay organized, productive, and secure in an increasingly digital world.
+
+---
+
+## References
+[1] GeeksforGeeks, "Real-Time Collaborative Editing App using React & WebSockets," Available:https://www.geeksforgeeks.org/real-time-collaborative-editing-app-using-react-websockets/, [Accessed: Mar. 16, 2025].
+[2] V. I. Xentael, "Popular note-taking apps share these security flaws – Security tips for developers,"Medium,Available:https://medium.com/@vixentael/popular-note-taking-apps-share-these-security-flaws-security-tips-for-developers-326180e41329, [Accessed: Mar. 16, 2025].
