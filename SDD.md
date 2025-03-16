@@ -595,7 +595,8 @@ Post Conditions:
 
 #### 3.2.2.6 Document Upload and Processing
 
-Summary: This diagram describes the process of uploading and processing documents to extract and integrate content into notes.
+
+Summary: This diagram describes the process of uploading and processing documents, including OCR-based text extraction, to integrate content into notes.
 
 Actors:
 
@@ -621,9 +622,11 @@ Basic Sequence:
 
 	Content Extraction:
 
-	    The system processes the document to extract text, images, and metadata.
+           If the document is a text-based file (e.g., PDF, DOCX): The system directly extracts text, images, and metadata.
 
-	    Extracted content is displayed for user review.
+           If the document is an image (e.g., scanned PDF, JPG, PNG): The system applies OCR to extract text.
+
+           Extracted content is displayed for user review.
 
 	Integration:
 
@@ -642,8 +645,10 @@ Exceptions:
 	    The system rejects unsupported file formats and displays an error message.
 
 	Processing Failure:
-
-	    The system logs the failure and prompts the user to retry.
+            
+            If OCR fails to extract text, the system logs the failure and provides an option to retry.
+            
+            The user is notified if no readable text is found
 
 Post Conditions:
 
