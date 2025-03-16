@@ -10,7 +10,7 @@
 8. [Security and Privacy in Note Applications](#security-and-privacy-in-note-applications)  
 9. [Contributions of NoteWiz](#contributions-of-notewiz)  
 10. [Conclusion and Future Directions](#conclusion-and-future-directions)  
-11. [References](#referencec)  
+11. [References](#references)  
 
 ---
 
