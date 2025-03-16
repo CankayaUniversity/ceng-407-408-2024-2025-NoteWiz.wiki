@@ -916,24 +916,29 @@ separate copy.
 
 ### 3.2.7 Document Upload and Processing
 
-Enables users to upload documents such as PDFs, DOCX files, or images for analysis. Uploaded
-documents can be summarized, have text extracted, or be used for Q&A purposes.
+Enables users to upload documents such as PDFs, DOCX files, or images for analysis. Uploaded documents can be summarized, have text extracted using Optical Character Recognition (OCR), or be used for Q&A purposes.
 
 **Process Sequence:**
 
     1. User: Uploads a document.
-
-    2. System: Processes the document for Q&A.
-
+    2. System: Identifies the document type and processes it accordingly. If the document contains text, it is analyzed directly.If the document is an 
+    image, OCR is applied to extract text.
     3. User: Reviews the processed output and integrates it into notes or tasks if desired.
+    4. System: Extracts relevant content using AI-powered summarization and OCR.
+    5. System: Allows the user to interact with the extracted text (e.g., search, summarize, or ask AI-based questions).
+    6. User: Reviews the processed output and integrates it into notes or tasks if desired
 
 **Relevant Functional Requirements:**
 
 * ● REQ-1: The system must support uploads of common document formats (PDF, DOCX, images).
 
-* ● REQ-2: Documents should be processed for Q&A.
+* ● REQ-2: Documents should be processed for Q&A and summarization.
 
-* ● REQ-3: Users must be able to integrate processed content into their notes
+* ● REQ-3: Users must be able to integrate processed content into their notes.
+
+* ● REQ-4: The system must support OCR for extracting text from images or scanned documents.
+
+* ● REQ-5: Users must be able to edit or refine OCR-extracted text before saving.
 
 ### 3.2.8 Note Creation and Visualization
 
