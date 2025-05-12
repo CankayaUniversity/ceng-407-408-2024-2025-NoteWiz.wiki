@@ -3,8 +3,6 @@
 **Innovative System Design and Development II**
 
 **NOTEWIZ - Smart Note Taking Application**  
-Contributors: [Your Team Names Here]  
-Advisor: [Your Advisor's Name]
 
 ---
 
@@ -24,9 +22,8 @@ Advisor: [Your Advisor's Name]
  3.4 Bottom Navigation Menu  
 
 ---
-
 ## 1. Introduction
-NoteWiz is an intelligent, cross-platform note-taking and task management system that allows users to:
+NoteWiz is an intelligent, note-taking and task management system that allows users to:
 - Organize notes efficiently.
 - Track tasks with deadlines.
 - Upload relevant documents.
@@ -49,6 +46,7 @@ The **Notes** section lists all created notes. Each note shows:
 - Preview
 - Date of creation
 - Category (if available)
+
 
 Users can filter or search notes. Selecting a note opens a detailed view.
 
@@ -79,6 +77,9 @@ When a note is opened:
   - **Save** updates
   - **Ask AI**: Allows users to input a question, and receive AI-generated answers about the content.
 
+![NOTEWIZNOT](https://github.com/user-attachments/assets/f44ffd59-de57-4719-8e04-e99f64247e27)
+![NOTEWIZAIQA](https://github.com/user-attachments/assets/33b75409-3373-49d1-95ff-34e046d32737)
+
 ---
 
 ## 3. Functional Components
@@ -108,11 +109,18 @@ Visible on every screen for fast access:
 - **Statistics**
 - **Settings**
 
----
+![Ekran görüntüsü 2025-05-12 173546](https://github.com/user-attachments/assets/f89b70eb-df83-4dd2-93c7-be30c439e16e)
+![Ekran görüntüsü 2025-05-12 173705](https://github.com/user-attachments/assets/10675493-0431-43aa-a50e-9469c3630a05)
+![Ekran görüntüsü 2025-05-12 173810](https://github.com/user-attachments/assets/1f66adc4-1e9d-45cf-a403-9f058c1c1bc2)
+![Ekran görüntüsü 2025-05-12 174025](https://github.com/user-attachments/assets/5393b247-e660-489f-abc8-efe748e5fb07)
+![Ekran görüntüsü 2025-05-12 174036](https://github.com/user-attachments/assets/925c1826-6cbc-48c7-87b8-7f8bff70a7fb)
+![Ekran görüntüsü 2025-05-12 174049](https://github.com/user-attachments/assets/36f9fb37-2ef1-4078-aad1-92bcd0954564)
+![Ekran görüntüsü 2025-05-12 174107](https://github.com/user-attachments/assets/740807cc-c242-4421-8b76-7b46ca00aa0e)
+![NOTEWIZANAEKRAN](https://github.com/user-attachments/assets/9fa1da2c-23e3-420e-9ba2-316fb1407bfd)
 
-> ⚠️ For the best experience, use the app on a tablet device in portrait mode.
 
----
+
+
 
 **Thank you for using NoteWiz!**  
 Manage your notes. Track your tasks. Let AI help you stay productive.
