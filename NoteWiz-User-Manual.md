@@ -22,6 +22,7 @@
  3.4 Bottom Navigation Menu  
 
 ---
+
 ## 1. Introduction
 NoteWiz is an intelligent, note-taking and task management system that allows users to:
 - Organize notes efficiently.
@@ -40,6 +41,11 @@ When the app is opened, users are greeted with a dashboard view. At the top, a w
 - Recently added notes.
 - Quick actions: **New Note**, **Upload Document**, **Add Task**, and **Shared Notes**.
 
+<img src="https://github.com/user-attachments/assets/b0bc68a0-1394-4557-9772-e7232e63b809" width="400"/>
+<img src="https://github.com/user-attachments/assets/70e13d88-b314-4745-92eb-30fb0fae5833" width="400"/>
+
+
+
 ### 2.2 Notes Page
 The **Notes** section lists all created notes. Each note shows:
 - Title
@@ -47,8 +53,9 @@ The **Notes** section lists all created notes. Each note shows:
 - Date of creation
 - Category (if available)
 
-
 Users can filter or search notes. Selecting a note opens a detailed view.
+
+<img src="https://github.com/user-attachments/assets/5393b247-e660-489f-abc8-efe748e5fb07" width="400"/>
 
 ### 2.3 Tasks Page
 The **Tasks** screen displays tasks under three tabs:
@@ -56,8 +63,12 @@ The **Tasks** screen displays tasks under three tabs:
 - Each task includes priority, due time, and description.
 - Tasks can be checked to mark them as completed.
 
+<img src="https://github.com/user-attachments/assets/925c1826-6cbc-48c7-87b8-7f8bff70a7fb" width="400"/>
+
 ### 2.4 Calendar Page
 The **Calendar** view shows a monthly overview with task deadlines marked on respective days. Selecting a date displays associated tasks below the calendar.
+
+<img src="https://github.com/user-attachments/assets/36f9fb37-2ef1-4078-aad1-92bcd0954564" width="400"/>
 
 ### 2.5 Statistics Page
 This screen summarizes user productivity:
@@ -68,6 +79,9 @@ This screen summarizes user productivity:
   - Task completion status
   - Notes & tasks created in the last 7 days
 
+<img src="https://github.com/user-attachments/assets/74665071-fb4d-4797-8c78-1a331ee294e4" width="400"/>
+
+
 ### 2.6 Note Detail & AI Assistant
 When a note is opened:
 - Users can see the full content and background.
@@ -77,9 +91,15 @@ When a note is opened:
   - **Save** updates
   - **Ask AI**: Allows users to input a question, and receive AI-generated answers about the content.
 
-![NOTEWIZNOT](https://github.com/user-attachments/assets/f44ffd59-de57-4719-8e04-e99f64247e27)
-![NOTEWIZAIQA](https://github.com/user-attachments/assets/33b75409-3373-49d1-95ff-34e046d32737)
+<img src="https://github.com/user-attachments/assets/f44ffd59-de57-4719-8e04-e99f64247e27" width="400"/>
+<img src="https://github.com/user-attachments/assets/33b75409-3373-49d1-95ff-34e046d32737" width="400"/>
 
+### 2.7 Drawing
+When a note is opened:
+- The user can draw on the drawing page, so drawing can be done by touch or with a pen.
+
+<img src="https://github.com/user-attachments/assets/677ba30b-0a0c-4277-b89c-221d93c61761" width="400"/>
+<img src="https://github.com/user-attachments/assets/ea094c59-0555-4f53-b591-5bbadf173f9d" width="400"/>
 ---
 
 ## 3. Functional Components
@@ -88,11 +108,13 @@ When a note is opened:
 - Click on **New Note** or **Add Task**.
 - Input the title and content.
 - For tasks, assign a date/time and priority level.
+- The user can also create a note using the Drawing tool in the Notes section.
 
 ### 3.2 Uploading Documents
 - Use the **Upload Document** button on the Home Page.
 - The system supports common document formats (PDF, DOCX, etc.).
 - Uploaded files can be linked to notes.
+
 
 ### 3.3 Asking AI
 - Inside any note, click **Ask AI**.
@@ -109,18 +131,7 @@ Visible on every screen for fast access:
 - **Statistics**
 - **Settings**
 
-![Ekran görüntüsü 2025-05-12 173546](https://github.com/user-attachments/assets/f89b70eb-df83-4dd2-93c7-be30c439e16e)
-![Ekran görüntüsü 2025-05-12 173705](https://github.com/user-attachments/assets/10675493-0431-43aa-a50e-9469c3630a05)
-![Ekran görüntüsü 2025-05-12 173810](https://github.com/user-attachments/assets/1f66adc4-1e9d-45cf-a403-9f058c1c1bc2)
-![Ekran görüntüsü 2025-05-12 174025](https://github.com/user-attachments/assets/5393b247-e660-489f-abc8-efe748e5fb07)
-![Ekran görüntüsü 2025-05-12 174036](https://github.com/user-attachments/assets/925c1826-6cbc-48c7-87b8-7f8bff70a7fb)
-![Ekran görüntüsü 2025-05-12 174049](https://github.com/user-attachments/assets/36f9fb37-2ef1-4078-aad1-92bcd0954564)
-![Ekran görüntüsü 2025-05-12 174107](https://github.com/user-attachments/assets/740807cc-c242-4421-8b76-7b46ca00aa0e)
-![NOTEWIZANAEKRAN](https://github.com/user-attachments/assets/9fa1da2c-23e3-420e-9ba2-316fb1407bfd)
-
-
-
-
+---
 
 **Thank you for using NoteWiz!**  
 Manage your notes. Track your tasks. Let AI help you stay productive.
