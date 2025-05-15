@@ -198,7 +198,7 @@ The system should correctly track these updates.
 
 | TC ID         | Requirements | Priority | Scenario Description                                                                 |
 |---------------|--------------|----------|---------------------------------------------------------------------------------------|
-| TM.CREATE.01  | 3.2.4        | H        | User creates a new task inside a note with a title, description, and due date. The system saves and displays the task correctly. |
+| TM.CREATE.01  | 3.2.4        | H        | User creates a new task with a title, description, and due date. The system saves and displays the task correctly. |
 | TM.CREATE.02  | 3.2.4        | M        | User sets a reminder for a task, and the system sends a notification at the scheduled time. |
 | TM.TRACK.01   | 3.2.4        | M        | User marks a task as "Completed," and the system updates the status accordingly.     |
 | TM.TRACK.02   | 3.2.4        | M        | User modifies an existing task (e.g., changes due date, updates priority), and the system saves the changes correctly. |
