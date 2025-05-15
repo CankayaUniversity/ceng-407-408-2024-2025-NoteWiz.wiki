@@ -18,7 +18,7 @@
 | AIQA.PROC.02  | 3.2.3            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User asks a vague or unclear question, and the system prompts the user for clarification. |
 | AIQA.RESP.01  | 3.2.3            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User chooses to add the AI-generated response to the note, and the system correctly formats and saves the response. |
 | AIQA.RESP.02  | 3.2.3            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User chooses to display the AI-generated response as a pop-up, and the system shows it correctly. |
-| TM.CREATE.01  | 3.2.4            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User creates a new task inside a note with a title, description, and due date. The system saves and displays the task correctly. |
+| TM.CREATE.01  | 3.2.4            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User creates a new task with a title, description, and due date. The system saves and displays the task correctly. |
 | TM.CREATE.02  | 3.2.4            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User sets a reminder for a task, and the system sends a notification at the scheduled time. |
 | TM.TRACK.01   | 3.2.4            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User marks a task as "Completed," and the system updates the status accordingly. |
 | TM.TRACK.02   | 3.2.4            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User modifies an existing task (e.g., changes due date, updates priority), and the system saves the changes correctly. |
