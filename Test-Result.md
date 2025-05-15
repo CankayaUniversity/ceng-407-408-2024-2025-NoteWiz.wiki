@@ -49,3 +49,7 @@
 | UA.SECURE.03  | 3.2.9        | M        | User enters incorrect credentials, and the system displays an error message.         |Pass   |
 | UA.SECURE.04  | 3.2.9        | H        | User enables two-factor authentication and successfully logs in with a secondary verification code. |Pass   |
 | UA.SECURE.05  | 3.2.9        | M        | User forgets their password and successfully resets it via email.                    |Pass   |
+
+### Summary of the Test Results
+**According to our test results, we provided 3 of the Exit Criteria:**
+* 100% of the test cases are successfully executed.
