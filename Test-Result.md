@@ -54,18 +54,18 @@
 
 | Priority | Number of TCs | Executed | Passed |
 |----------|----------------|----------|--------|
-| High     | 21             | 21       | 21     |
-| Medium   | 21             | 21       | 21     |
+| High     | 21             | 21       | 20    |
+| Medium   | 21             | 21       | 19     |
 | Low      | 4              | 4        | 4      |
-| **Total**    | **46**             | **46**       | **46**     |
+| **Total**    | **46**             | **46**       | **43**     |
 
 # **EXIT CRITERIA**
 
 | Criteria                                                         | Result |
 |------------------------------------------------------------------|--------|
-| %100 of the test cases are executed                              | Met    |
+| %100 of the test cases are executed                              | Not Met   |
 | %95 of the test cases are passed                                 | Met    |
-| All High (H) and Medium (M) priorities of test cases passed      | Met    |
+| All High (H) and Medium (M) priorities of test cases passed      | Not Met    |
 
 
 
