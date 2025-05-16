@@ -41,9 +41,9 @@
 | NR.ALERT.01   | 3.2.2 , 3.2.6    | H        | 2025-05-15 | Halit Emir Turan | Pass   | User sets a reminder for a task, and the system sends a notification. |
 | NR.ALERT.02   | 3.2.2 , 3.2.6    | M        | 2025-05-15 | Halit Emir Turan | Pass   | A shared note is edited, and all collaborators receive an update alert. |
 | NR.ALERT.03   | 3.2.2 , 3.2.6    | L        | 2025-05-15 | Halit Emir Turan | Pass   | User receives an AI-generated insight notification. |
-| OM.ACCESS.01  | 3.2.6            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User opens and edits a note while offline, and changes sync when reconnected. |
-| OM.ACCESS.02  | 3.2.6            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User creates a new note while offline, and it appears in the app. |
-| OM.ACCESS.03  | 3.2.6            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User tries to use AI-powered features offline, and the system displays a message indicating that internet access is required. |
+| OM.ACCESS.01  | 3.2.6            | H        | 2025-05-15 | Halit Emir Turan | Could not be officially tested.  | User opens and edits a note while offline, and changes sync when reconnected. |
+| OM.ACCESS.02  | 3.2.6            | M        | 2025-05-15 | Halit Emir Turan | Could not be officially tested.   | User creates a new note while offline, and it appears in the app. |
+| OM.ACCESS.03  | 3.2.6            | M        | 2025-05-15 | Halit Emir Turan | Could not be officially tested.  | User tries to use AI-powered features offline, and the system displays a message indicating that internet access is required. |
 | UA.SECURE.01  | 3.2.9            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User successfully signs up with email and password. |
 | UA.SECURE.02  | 3.2.9            | H        | 2025-05-15 | Halit Emir Turan | Pass   | User logs in with valid credentials and is granted access. |
 | UA.SECURE.03  | 3.2.9            | M        | 2025-05-15 | Halit Emir Turan | Pass   | User enters incorrect credentials, and the system displays an error message. |
