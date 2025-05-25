@@ -1,3 +1,2 @@
-[CENG408NOTEWIZ.docx](https://github.com/user-attachments/files/20306892/CENG408NOTEWIZ.docx)
 
-[Uploading CENG408NOTEWIZ.pdf…]()
+[CENG408NOTEWIZ.pdf](https://github.com/user-attachments/files/20431702/CENG408NOTEWIZ.pdf)
